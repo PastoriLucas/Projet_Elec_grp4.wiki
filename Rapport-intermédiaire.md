@@ -15,6 +15,10 @@ Lors des premiers jours d’avancement du projet, nous nous sommes tous penchés
 
 ## Schéma électronique finalisé et définitif de la carte
 
+![Board](https://cdn.discordapp.com/attachments/555871606145155092/709115468287311953/board.png)
+![schema](https://cdn.discordapp.com/attachments/555871606145155092/709115533391298560/schema_eagle.png)
+
+
 ## Etat d’avancement général
 A ce point ci de l’avancement du projet, le schéma effectué sur Eagle est totalement terminé (c.f. schéma ci-dessus). Quant au schéma effectué sur Proteus, celui-ci est sur le point d’être terminé, il ne reste plus que quelques détails à peaufiner.
 ### Etat d’avancement de la simulation.
