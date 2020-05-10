@@ -5,7 +5,11 @@ Dans le cadre du cours d’électronique digitale et analyse de signaux, la bonn
 Lors des premiers jours d’avancement du projet, nous nous sommes tous penchés sur la compréhension des différents logiciels et des différentes applications utilisées lors de l’élaboration de ce projet, principalement Proteus et Eagle. Cette découverte n’a pas été de tout repos, car ces logiciels ne sont pas faciles à utiliser (ou du moins lorsque l’on débute dessus) pour des étudiants comme nous n’ayant jamais utilisé de programmes électroniques comme ceux-ci. Après quelques temps, les premiers résultats fonctionnels apparaissent, chaque membre du groupe apportant sa propre pierre dans la construction de l’édifice.
      Tandis que Matthieu et Lucas se sont plus penchés sur Eagle, Nathan et Gauthier se sont plus penchés sur Proteus et le programme en C, chacun ayant rempli sa partie pour l’échéance convenue. 
      C’est seulement 1 mois plus tard que nous nous sommes relancés dans le projet. La route était encore longue. Le programme en C comportait encore quelques erreures et nous devions encore nous lancer dans le code Java, pour l’interface graphique, et la connexion entre cette interface et la simulation. Lucas et Matthieu se sont donc intéressés au code Java, tandis que Gauthier a apporté les modifications nécessaires au code C. Une fois les deux parties terminées, nous avons travaillés à 4 sur la liaison entre l’interface graphique et proteus ainsi que sur le rapport. 
- Schéma électronique finalisé et définitif de la carte
+## Schéma électronique finalisé et définitif de la carte
+
+![Board](https://cdn.discordapp.com/attachments/555871606145155092/709115468287311953/board.png)
+![schema](https://cdn.discordapp.com/attachments/555871606145155092/709115533391298560/schema_eagle.png)
+
 ## Les codes : 
 ### Code C : 
 https://github.com/PastoriLucas/Projet_Elec_grp4/tree/master/C
