@@ -22,6 +22,8 @@ https://github.com/PastoriLucas/Projet_Elec_grp4/tree/master/C
 https://github.com/PastoriLucas/Projet_Elec_grp4/tree/master/Java/src/Final
 ## Tests : 
 
+[Tests.pdf](https://github.com/PastoriLucas/Projet_Elec_grp4/files/4606774/RapportFinal_11-05-2020.pdf)
+
 ## Conformité :
 Les conditions un peu particulières de la fin de cette année académique ont rendu la réalisation de la partie physique de ce projet impossible. Nous nous sommes donc concentrés sur la simulation avec proteus et l’interface java. Notre projet ne suit donc pas totalement le cahier des charges, car celui-ci n’a pas été modifié malgré les changements dues aux conditions.
 ## Planning
