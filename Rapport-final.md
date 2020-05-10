@@ -8,7 +8,8 @@ Lors des premiers jours d’avancement du projet, nous nous sommes tous penchés
      Tandis que Matthieu et Lucas se sont plus penchés sur Eagle, Nathan et Gauthier se sont plus penchés sur Proteus et le programme en C, chacun ayant rempli sa partie pour l’échéance convenue. 
      C’est seulement 1 mois plus tard que nous nous sommes relancés dans le projet. La route était encore longue. Le programme en C comportait encore quelques erreures et nous devions encore nous lancer dans le code Java, pour l’interface graphique, et la connexion entre cette interface et la simulation. Lucas et Matthieu se sont donc intéressés au code Java, tandis que Gauthier a apporté les modifications nécessaires au code C. Une fois les deux parties terminées, nous avons travaillés à 4 sur la liaison entre l’interface graphique et proteus ainsi que sur le rapport. 
 
-Résumé par partie : https://docs.google.com/spreadsheets/d/1uikru_Eu6eRjnseVMdFnUMNtUcDU7fpHx2tw2aQIA9Q/edit#gid=0
+Résumé par partie : [Répartition des tâches.xlsx](https://github.com/PastoriLucas/Projet_Elec_grp4/files/4606784/Gestion.Projet.Electronique.xlsx)
+
 
 ## Schéma électronique finalisé et définitif de la carte
 
