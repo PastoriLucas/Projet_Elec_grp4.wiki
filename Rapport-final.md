@@ -8,15 +8,9 @@ Lors des premiers jours d’avancement du projet, nous nous sommes tous penchés
  Schéma électronique finalisé et définitif de la carte
 ## Les codes : 
 ### Code C : 
-
-Le plus simple sera le liens vers GitHub je crois
-Ou alors on mets le rapport dans le wiki github :) 
+https://github.com/PastoriLucas/Projet_Elec_grp4/tree/master/C
 ### Code Java : 
-
-Le plus simple sera le liens vers GitHub je crois
-
-
-
+https://github.com/PastoriLucas/Projet_Elec_grp4/tree/master/Java/src/Final
 ## Tests : 
 
 ## Conformité :
