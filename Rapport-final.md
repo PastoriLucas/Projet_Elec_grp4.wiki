@@ -1,5 +1,3 @@
-# Projet d’électronique digitale et analyse des signaux : Rapport final
-
 ## Objectifs du projet 
 
 Dans le cadre du cours d’électronique digitale et analyse de signaux, la bonne connaissance des PIC’s devient presque incontournable dû à la grande utilisation de celles-ci. En effet, ces PIC’s deviennent des composant universels au sein des différents systèmes électroniques. Le but de ce projet est donc de créer un télémètre à ultrasons dont le résultat sera envoyé au PIC. Pour un affichage efficace, une application Java sera liée à ce projet afin de gérer le seuil limite de distance toléré, ainsi que d’avoir un autre rendu de la distance reçue. 
