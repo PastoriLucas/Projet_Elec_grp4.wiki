@@ -69,6 +69,7 @@ Datasheet HC-SR04 : https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04
 Datasheet RS232 : https://www.alldatasheet.com/datasheet-pdf/pdf/81905/ETC/RS232.html
 
 RXTX : 
+
 https://www.youtube.com/watch?v=8rnCzYv_8WU&t=368s
 
 https://www.youtube.com/watch?v=hteeNdA7pOo&t=262s
