@@ -30,7 +30,7 @@ https://github.com/PastoriLucas/Projet_Elec_grp4/tree/master/Java/src/Final
 
 ## Tests : 
 
-[Tests.pdf](https://github.com/PastoriLucas/Projet_Elec_grp4/files/4606774/RapportFinal_11-05-2020.pdf)
+[Tests.pdf](https://github.com/PastoriLucas/Projet_Elec_grp4/files/4608493/Gestion.Projet.Electronique.-.Tests.pdf)
 
 ## Conformité :
 
