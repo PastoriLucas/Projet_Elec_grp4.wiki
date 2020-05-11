@@ -70,6 +70,8 @@ Datasheet RS232 : https://www.alldatasheet.com/datasheet-pdf/pdf/81905/ETC/RS232
 
 RXTX : 
 https://www.youtube.com/watch?v=8rnCzYv_8WU&t=368s
+
 https://www.youtube.com/watch?v=hteeNdA7pOo&t=262s
+
 https://blog.henrypoon.com/blog/2011/01/01/serial-communication-in-java-with-example-program/?fbclid=IwAR04QC0veYWMYxBM6ZO78UnvBfijFhy2DsxoaBd-xc6EEnVUKAryk_rNU-A
 
