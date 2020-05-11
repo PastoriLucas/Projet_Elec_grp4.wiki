@@ -62,19 +62,20 @@ Nous attendions beaucoup la partie pratique avec la carte. Pour nous, elle aurai
 
 ## Bibliographie
 
-Datasheet PIC 18F458 : http://ww1.microchip.com/downloads/en/devicedoc/41159e.pdf
+Datasheet contrôleur PIC 18F458 : http://ww1.microchip.com/downloads/en/devicedoc/41159e.pdf
 
-Datasheet HC-SR04 : https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf
+Datasheet sonde à ultrasons HC-SR04 : https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf
 
-Datasheet RS232 : https://www.alldatasheet.com/datasheet-pdf/pdf/81905/ETC/RS232.html
+Datasheet port COM RS232 : https://www.alldatasheet.com/datasheet-pdf/pdf/81905/ETC/RS232.html
 
-Datasheet D4511 : https://pdf1.alldatasheet.com/datasheet-pdf/view/50863/FAIRCHILD/CD4511BC.html
+Datasheet décodeur CD4511 : https://pdf1.alldatasheet.com/datasheet-pdf/view/50863/FAIRCHILD/CD4511BC.html
 
-RXTX : 
+RXTX :
 
 https://www.youtube.com/watch?v=8rnCzYv_8WU&t=368s
 
 https://www.youtube.com/watch?v=hteeNdA7pOo&t=262s
 
 https://blog.henrypoon.com/blog/2011/01/01/serial-communication-in-java-with-example-program/?fbclid=IwAR04QC0veYWMYxBM6ZO78UnvBfijFhy2DsxoaBd-xc6EEnVUKAryk_rNU-A
+
 
