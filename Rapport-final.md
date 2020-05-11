@@ -63,5 +63,8 @@ Nous attendions beaucoup la partie pratique avec la carte. Pour nous, elle aurai
 ## Bibliographie
 
 Datasheet PIC 18F458 : http://ww1.microchip.com/downloads/en/devicedoc/41159e.pdf
+
 Datasheet HC-SR04 : https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf
+
 Datasheet RS232 : https://www.alldatasheet.com/datasheet-pdf/pdf/81905/ETC/RS232.html
+
