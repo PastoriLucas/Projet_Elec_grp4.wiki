@@ -59,3 +59,9 @@ Nous pourrions également gérer le débordement des registres dans la simulatio
 ## Conclusion
 
 Nous attendions beaucoup la partie pratique avec la carte. Pour nous, elle aurait été la partie la plus ‘ludique’ et chouette à faire. Néanmoins, à cause des conditions exceptionnelles, cette partie du projet a été abandonnée, ce qui a découragé une partie du groupe. Malgré cela, le projet a été très instructif, nous a permis d’approfondir nos connaissances en programmation mais aussi à travailler avec des datasheets et de découvrir de nouveaux programmes. Ce projet nous a également ouvert les yeux sur un nouveau domaine d’application de l’informatique auquel nous n’avions jamais eu affaire. En tant qu’étudiants, c’est toujours un point positif de découvrir de nouveaux horizons dans notre domaine de prédilection.
+
+## Bibliographie
+
+Datasheet PIC 18F458 : http://ww1.microchip.com/downloads/en/devicedoc/41159e.pdf
+Datasheet HC-SR04 : https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf
+Datasheet RS232 : https://www.alldatasheet.com/datasheet-pdf/pdf/81905/ETC/RS232.html
